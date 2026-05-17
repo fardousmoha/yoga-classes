@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Anybody", sans-serif;
+
+}
+.container{
+    width: min(90%, 1120px);
+    margin-inline: auto;
+
+}
+header{
+    background-color: #fafaf6;
+    height: 4.5rem;
+}
+.desktop-menu{
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.menus-link{
+    display: flex;
+    gap: 1rem;
+}
+.menus-link li{
+    list-style: none;
+}
+.menus-link li a{
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    color:#2b2b2b;
+    
+}
+.menus-link li a:hover{
+    color: #6384d7;
+}
+.desktop-menu h1{
+    font-size: 1.25rem;
+    font-weight: 700;
+
+}
