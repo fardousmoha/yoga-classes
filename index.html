@@ -11,13 +11,15 @@
     <header>
         <!-- hamburger -->
         <div class="hamburger">
+      <i class="fa-solid fa-bars" data-visible="true"></i>
+       <i class="fa-solid fa-close" data-visible="false"></i> 
 
 
 
 
-
-             <!-- desktop - menu -->
+             
         </div>
+        <!-- desktop - menu -->
         <nav class="container desktop-menu">
            <!--left-menu-->
            <ul id="left-menu" class="menus-link">
@@ -46,11 +48,193 @@
 
        <!-- mobile - menu -->
         
-            <nav class="mobile-menu">
-
+            <nav class="mobile-menu"  data-visible="false">
+                <div class="navigation">
+                    <h1>RetreatM5</h1>
+                    <ul class="menus-link">
+                        <li><a href="#">Our philosophy</a></li>
+                        <li><a href="#">Houses</a></li>
+                        <li><a href="#">Map</a></li>
+                        <li><a href="#">Leisure</a></li>
+                        <li><a href="#">How to get there</a></li>
+                        <li><a href="#">Contacts</a></li>
+                    </ul>
+                    <div class="mobile-menu-actions">
+                        <a href="#" class="btn-primary">Book a room</a>
+                        <a href="#" class="btn-secondary">Write a review</a>
+                    </div>
+                </div>
             </nav>
+
+
+
+
+
 
         
     </header>
+    <section class="hero">
+        <div class="container">
+            <h1>You cannot do Yoga <br>
+                YOGA IS YOUR NATURAL STATE 
+            </h1>
+            <button class="btn"> Learn More</button>
+        </div>
+        
+    </section>
+
+    <!-- Section Yoga  -->
+
+    <div class="container  yoga">
+        <div class="content">
+         <h1>Yoga is the journey of the self, through the self, to the self.</h1>
+         <p>Experience the transformative power of yoga and find inner peace and balance.</p>
+        
+     </div>
+    </div>
+    <!--info box -->
+    <section>
+        <div class="container">
+        <div class="info-boxs">
+
+             <!--box1-->
+        <div class="box">
+            <img src="https://images.unsplash.com/photo-1588286840104-8957b019727f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="box1">
+            <h1>why should you do yoga</h1>
+            <p>Yoga offers numerous physical and mental health benefits, including improved flexibility, strength, and balance.</p>
+           <div>
+                <button  class="btn" >view details</button>
+            </div>
+        </div>
+
+
+        <!--box2-->
+
+         <div class="box">
+            <img src="https://images.unsplash.com/photo-1552196527-bffef41ef674?q=80&w=1026&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="box2">
+            <h1>why should you do yoga</h1>
+            <p>Yoga offers numerous physical and mental health benefits, including improved flexibility, strength, and balance.</p>
+              <div>
+                <button  class="btn" >view details</button>
+            </div>
+        </div>
+
+        
+
+
+
+         <!--box3-->
+         <div class="box">
+            <img src="https://images.unsplash.com/photo-1683056255281-e52a141924f0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHlvZ2ElMjBjbGFzc3xlbnwwfHwwfHx8MA%3D%3D" alt="box3">
+            <h1>why should you do yoga</h1>
+            <p>Yoga offers numerous physical and mental health benefits, including improved flexibility, strength, and balance.</p>
+         <div>
+                <button  class="btn" >view details</button>
+            </div>
+        </div>
+
+
+
+
+          <!--box4-->
+         <div class="box">
+            <img src="https://images.unsplash.com/photo-1643682661119-28da0685be2c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="box4">
+            <h1>why should you do yoga</h1>
+            <p>Yoga offers numerous physical and mental health benefits, including improved flexibility, strength, and balance.</p>
+            <div>
+                <button  class="btn" >view details</button>
+            </div>
+        </div>
+
+
+
+
+        </div>
+
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+    </section>
+ 
+
+    <section class="perfect-condition">
+        <div class="container">
+            <h2>Yoga is the perfect condition of freedom</h2>
+           <p>Dignissim diam quis enim lobortis scelerisque fermentum. Ipsum a arcu<br>
+                cursus vitae congue mauris rhoncus. Velit euismod in pellentesque massa<br>
+                placerat duis. Nulla malesuada pellentesque elit eget gravida. Enim sit amet<br>
+                venenatis urna. Venenatis a condimentum vitae sapien pellentesque<br>
+                 habitant morbi tristique.</p>
+        </div>
+
+    </section>
+
+
+
+     <section class="yoga-class">
+        <div class="container yoga-box">
+            <h3>CHOOSE YOUR CLASS AND START YOUR <br> TRAINING</h3>
+            <button class="btn">Book a class</button>
+
+    </section>
+
+    
+
+
+
+
+      <footer>
+        <div class="container">
+    <p>&copy; Copyright 2022 Mobirise - All Rights Reserved</p>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+       <script>
+        const hamburger = document.querySelector('.hamburger');
+        const mobileMenu = document.querySelector(".mobile-menu");
+        const icons = document.querySelectorAll("i");
+
+        hamburger.addEventListener("click", function (event) {
+            const isVisible = mobileMenu.getAttribute('data-visible');
+            if (isVisible == "true") {
+                // qari hiding
+                mobileMenu.setAttribute('data-visible', "false");
+                icons[0].setAttribute('data-visible', "true");
+                icons[1].setAttribute('data-visible', "false");
+            } else if (isVisible == "false") {
+                // soo bandhig showing
+                mobileMenu.setAttribute('data-visible', "true");
+                icons[0].setAttribute('data-visible', "false");
+                icons[1].setAttribute('data-visible', "true");
+            }
+        });
+
+
+    </script>
 </body>
 </html>
